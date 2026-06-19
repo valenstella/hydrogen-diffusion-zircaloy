@@ -16,6 +16,15 @@ dC/dt = D d²C/dx²
 - NumPy
 - Matplotlib
 
+## Physical Background
+
+Hydrogen ingress in zirconium alloys can lead to hydride precipitation,
+which may reduce fracture toughness and contribute to degradation
+mechanisms in nuclear fuel cladding.
+
+This project implements a simplified one-dimensional diffusion model
+based on Fick's Second Law.
+
 ## Results
 
 Hydrogen concentration progressively penetrates the material as time advances.
